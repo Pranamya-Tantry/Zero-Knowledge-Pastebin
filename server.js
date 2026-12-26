@@ -105,7 +105,9 @@ app.get("/paste/:id",async(req,res)=>{    //get the info from that id fromm MONG
     }
 });
 //makes server at port 3000 ready to take req from frontend
-app.listen(3000,()=>{  //starts the backend server and makes it listen to port 3000
-    console.log("Server is  running on port 3000");
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server running on port ${PORT}`);
 });
 //for link in terminal folder run "node"
