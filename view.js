@@ -41,7 +41,7 @@ async function getPaste(){ //trying to decode the info
         const message=decoder.decode(decrypted);   //converts bytes to strings
         
         pasteContent.innerHTML=message;  //displays the decrypted message 
-        pasteContent.classname="language-"+data.language;    //creates a class for pastecontent
+        pasteContent.className="language-"+data.language;    //creates a class for pastecontent
         hljs.highlightElement(pasteContent);    //this is for highlighting
     
     }catch(error){
