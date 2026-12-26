@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zero Knowledge pastebin </title>
+    <link  rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/github-dark.min.css">
+    <!--above for dark themme and syntax highlighting-->
+</head>
+<body>
+    <div class="basic">
+        <h1>Secure Paste</h1>
+        <p class="subtitles">
+            Share text and code privately. Your secrets stay yours.
+        </p>
+    </div>
+    
+    <div class="header">
+        <div class="form">
+            <label for="pasteContent">Your Paste</label>
+            <textarea id="pasteContent" placeholder="Write something private"></textarea>
+        </div>
+
+        <label for="language">Programming Language</label>
+        <select id="language">
+            <option value=""selected disabled>Select</option>    //disabled means cannot select this
+            <option value="notalang">Not programming</option>
+            <option value="javascript">Java Script</option>
+            <option value="python">Python</option>
+            <option value="cpp">C++</option>
+            <option value="c">C</option>
+            <option value="java">Java</option>
+        </select>
+
+        <label for="expiry">Paste Expired In</label>
+        <select id="expiry">        <!--value in  seconds-->
+            <option value="10">10 seconds</option>
+            <option value="600">10 Minutes</option>
+            <option value="3600">1 Hour</option>
+            <option value="86400">1 Day</option>
+        </select>
+
+        <div class="burn-container">
+            <div class="text">
+                <h3>Burn after Reading</h3>
+                <p>Delete after first successful view</p>
+                <input type="checkbox" id="burn">   <!--checked if u alr want it checked here no*-->
+            </div>
+        </div>
+
+        <button id="createLink">Create Secure Paste</button>    <!--create link button-->
+        
+        <div id="display"></div>        <!--Generate link ->display the link-->
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
