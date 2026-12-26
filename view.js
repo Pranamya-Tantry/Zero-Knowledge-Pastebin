@@ -8,7 +8,7 @@ console.log(pasteId);
 console.log(keyString);
 async function getPaste(){ //trying to decode the info
     try{
-        const response=await fetch("http://https://zero-knowledge-pastebin.onrender.com/paste/"+pasteId);   //sende request to backent to get data
+        const response=await fetch("https://zero-knowledge-pastebin.onrender.com/paste/"+pasteId);   //sende request to backent to get data
         const data=await response.json();  //the ans is in json format->object
         console.log(data);
         //if request failed
